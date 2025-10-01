@@ -1,0 +1,9 @@
+whisper
+torch
+transformers
+sentence-transformers
+pandas
+numpy
+pydub
+faiss-cpu
+tk
